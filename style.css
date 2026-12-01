@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  background: white;
+  color: #252525;
+  font: 112.5%/1.6 Georgia, "Times New Roman", serif;
+}
+
+body {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 8vw, 5rem) 1.35rem;
+}
+
+h1, h2, p, ul { margin: 0; }
+h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -.04em; }
+h2 { font-size: 1.25rem; line-height: 1.35; }
+h1 + p, main > p + p, article p + p { margin-top: 1rem; }
+section, article { margin-top: 2rem; }
+ul { padding-left: 1.25rem; margin-top: .55rem; }
+li + li { margin-top: .3rem; }
+.projects li + li { margin-top: .55rem; }
+a { color: #254e83; text-underline-offset: .17em; }
+a:hover { color: #14283e; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+small, .status { font-size: .88rem; font-weight: normal; color: #595959; }
+.status { margin-bottom: .5rem; }
+
+nav {
+  display: flex;
+  gap: 1.4rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+}
+nav a {
+  padding: .25rem 0 .45rem;
+  color: #595959;
+  text-decoration: none;
+}
+nav a[aria-current], nav a:hover {
+  color: #252525;
+  box-shadow: inset 0 -2px currentColor;
+}
