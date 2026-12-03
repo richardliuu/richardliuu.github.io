@@ -11,14 +11,24 @@
     <a href="index.html">About</a>
     <a href="projects.html" aria-current="page">Projects</a>
     <a href="blog.html">Blog</a>
+    <a href="experiences.html">experiences</a>
   </nav>
   <main>
-      <h1>Projects</h1>
-      <ul class="projects">
-        <li><strong>Whale movement.</strong> Comparing the paths of simulated whales with real tracking data.</li>
-        <li><strong>Synthetic speech.</strong> Testing how small changes to a speech model affect the way it reads a sentence.</li>
-        <li><strong>Gravitational lensing.</strong> Studying how well a neural network can measure an Einstein ring as observing conditions change.</li>
-      </ul>
+    <h1>Projects</h1>
+    <section>
+      <h2>Research</h2>
+      <article class="paper" id="stream-crossing">
+        <span class="event">Reinforcement learning</span>
+        <h3><span>Evaluating Navigation Policies Under Controlled Variations in Perpendicular Stream Crossing</span></h3>
+        <p class="byline"><strong>Richard Liu</strong>, Roy Lu &middot; New in Machine Learning workshop, NeurIPS 2026</p>
+        <p>Can a policy trained to cross one stream of traffic safely cross two in a row?
+          We compared four ways for a simulated pedestrian to decide when to stop or move.
+          Across five training seeds, PPO crossed successfully in 89.3% of trials with one stream
+          and 10.7% with two. A controller that predicted gaps between vehicles succeeded in 85.3% of two-stream trials.</p>
+        <p class="paper-resources">
+          <a href="https://github.com/richardliuu/Evaluating-Navigation-Policies-Under-Controlled-Variations-in-Perpendicular-Stream-Crossing">Code</a></p>
+      </article>
+    </section>
   </main>
 </body>
 </html>
